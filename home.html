@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Business - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Acme Business</div>
+      <nav class="nav nav-secondary" aria-label="Primary">
+        <a href="home.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#support">Contact</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="home-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="home-title">Welcome to Acme Business.</h1>
+          <p>
+            This is the Home page. Jump to what you need, fast.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="index.html#services">View services</a>
+            <span class="btn-space" aria-hidden="true"></span>
+            <a class="btn btn-secondary" href="index.html#contact">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <h2>Quick links</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Services</h3>
+            <p>What we do for your business.</p>
+            <a href="index.html#services">Learn more</a>
+          </article>
+          <article class="card">
+            <h3>About</h3>
+            <p>Who we are and how we work.</p>
+            <a href="index.html#about">Learn more</a>
+          </article>
+          <article class="card">
+            <h3>Contact</h3>
+            <p>Get in touch with us today.</p>
+            <a href="index.html#contact">Learn more</a>
+          </article>
+                    <article class="card">
+            <h3>Support</h3>
+            <p>Customer suppport.</p>
+            <a href="index.html#support">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Acme Business</span>
+      <a href="home.html" class="footer-link">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

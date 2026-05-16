@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Business</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Acme Business</div>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#support">Support</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Simple solutions for real business.</h1>
+          <p>
+            We help small teams get organized, grow customers, and ship faster.
+            This is a basic HTML/CSS business website.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#support">Get support</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Websites</h3>
+            <p>Clean pages that load fast and convert visitors.</p>
+          </article>
+          <article class="card">
+            <h3>Branding</h3>
+            <p>Simple identity and messaging your customers understand.</p>
+          </article>
+          <article class="card">
+            <h3>Support</h3>
+            <p>Ongoing help to keep your site and business running smoothly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section-muted">
+      <div class="container about-inner">
+        <div>
+          <h2>About</h2>
+          <p>
+            Acme Business is a friendly team focused on practical results.
+            We keep things simple: define the goal, build the plan, and deliver.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT SECTION -->
+    <section id="support" class="section">
+      <div class="container">
+        <h2>Support</h2>
+        <p class="lead">Need help maintaining your site or improving your business flow?</p>
+
+        <div class="grid" style="margin-top: 1rem;">
+          <article class="card">
+            <h3>Updates</h3>
+            <p>Keep your site fast, secure, and up to date.</p>
+          </article>
+          <article class="card">
+            <h3>Troubleshooting</h3>
+            <p>Fix issues quickly with clear communication.</p>
+          </article>
+          <article class="card">
+            <h3>Improvements</h3>
+            <p>Small changes that make a big difference.</p>
+          </article>
+        </div>
+
+        <div class="contact-box" style="margin-top: 1rem;">
+          <p><strong>(1)</strong> Tell us what you need.</p>
+          <p><strong>(2)</strong> We suggest a plan and timeline.</p>
+          <p><strong>(3)</strong> You get clear updates until it’s done.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="lead">Send us a message and we’ll reply soon.</p>
+        <div class="contact-box">
+          <p><strong>Email:</strong> <a href="mailto:hello@acme.com">hello@acme.com</a></p>
+          <p><strong>Location:</strong> Remote / Worldwide</p>
+          <p><strong>Hours:</strong> Mon–Fri, 9am–5pm</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER SECTION -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Acme Business</span>
+      <a href="#" class="footer-link">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
